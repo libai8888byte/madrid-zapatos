@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.1">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Madrid Zapatos | Shoe Shop&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body { margin:0; font-family: Arial, sans-serif; background:#fafafa; color:#333; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header { background:#111; color:#fff; padding:15px 30px; display:flex; justify-content:space-between; align-items:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header h1 { margin:0; font-size:24px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a { color:#fff; margin:0 10px; text-decoration:none; font-weight:bold; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a:hover { color:#f0c040; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero { background:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') center/cover no-repeat; height:60vh; display:flex; align-items:center; justify-content:center; color:#fff; text-align:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero h2 { font-size:48px; background:rgba(0,0,0,0.5); padding:10px 20px; border-radius:8px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section { padding:50px 20px; max-width:1200px; margin:auto; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section h2 { text-align:center; margin-bottom:30px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.products { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product { background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); padding:15px; text-align:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product img { max-width:100%; border-radius:8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product h3 { margin:15px 0 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product button { padding:10px 15px; background:#111; color:#fff; border:none; border-radius:5px; cursor:pointer; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product button:hover { background:#f0c040; color:#111; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about { background:#fff; border-radius:8px; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-form { display:grid; gap:15px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-form input, .contact-form textarea { padding:10px; width:100%; border:1px solid #ccc; border-radius:5px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-form button { padding:12px; background:#111; color:#fff; border:none; border-radius:5px; cursor:pointer; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-form button:hover { background:#f0c040; color:#111; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer { background:#111; color:#fff; text-align:center; padding:20px; margin-top:40px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-toggle { cursor:pointer; font-size:14px; background:#f0c040; color:#111; padding:5px 10px; border-radius:4px; margin-left:10px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Madrid Zapatos&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#home" data-en="Home" data-es="Inicio"&gt;Home&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#shop" data-en="Shop" data-es="Tienda"&gt;Shop&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#about" data-en="About" data-es="Nosotros"&gt;About&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#contact" data-en="Contact" data-es="Contacto"&gt;Contact&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="lang-toggle" onclick="toggleLang()"&gt;ES&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Hero --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="hero" id="home"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 data-en="Step into Style in Madrid" data-es="Da un Paso con Estilo en Madrid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Step into Style in Madrid</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Shop --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="section" id="shop"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 data-en="Our Shoes" data-es="Nuestros Zapatos"&gt;Our Shoes&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="products"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="product"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="https://images.unsplash.com/photo-1528701800489-20be9c1f6e0d" alt="Classic Sneakers"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 data-en="Classic Sneakers" data-es="Zapatillas Clásicas"&gt;Classic Sneakers&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;€59.99&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button data-en="Add to Cart" data-es="Añadir al Carrito"&gt;Add to Cart&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="product"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f" alt="Elegant Heels"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 data-en="Elegant Heels" data-es="Tacones Elegantes"&gt;Elegant Heels&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;€79.99&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button data-en="Add to Cart" data-es="Añadir al Carrito"&gt;Add to Cart&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="product"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="https://images.unsplash.com/photo-1519741491391-719a28a7444a" alt="Leather Boots"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 data-en="Leather Boots" data-es="Botas de Cuero"&gt;Leather Boots&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;€99.99&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button data-en="Add to Cart" data-es="Añadir al Carrito"&gt;Add to Cart&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- About --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="section" id="about"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 data-en="About Us" data-es="Sobre Nosotros"&gt;About Us&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="about"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p data-en="Located in the heart of Madrid, we bring you the best shoes crafted with passion and quality. Our mission is to make every step stylish and comfortable."</p>
+<p class="p1"><span class="Apple-converted-space">         </span>data-es="Ubicados en el corazón de Madrid, te ofrecemos los mejores zapatos elaborados con pasión y calidad. Nuestra misión es que cada paso sea elegante y cómodo."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">         </span>Located in the heart of Madrid, we bring you the best shoes crafted with passion and quality.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Contact --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="section" id="contact"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 data-en="Contact Us" data-es="Contáctanos"&gt;Contact Us&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;form class="contact-form"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;input type="text" placeholder="Name / Nombre" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;input type="email" placeholder="Email" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;textarea rows="4" placeholder="Message / Mensaje"&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button data-en="Send Message" data-es="Enviar Mensaje"&gt;Send Message&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;iframe<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.768877373758!2d-3.703790684603642!3d40.416775979364874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42289c1e2345bf%3A0x6f2c7b1f7cb4ed6!2sMadrid%2C%20Spain!5e0!3m2!1sen!2ses!4v1674149083945"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"&gt;&lt;/iframe&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;&amp;copy; 2025 Madrid Zapatos | &lt;span data-en="All rights reserved" data-es="Todos los derechos reservados"&gt;All rights reserved&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Language Script --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentLang = 'en';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function toggleLang() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>currentLang = currentLang === 'en' ? 'es' : 'en';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll('[data-en]').forEach(el =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>el.textContent = el.getAttribute('data-' + currentLang);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelector('.lang-toggle').textContent = currentLang === 'en' ? 'ES' : 'EN';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
